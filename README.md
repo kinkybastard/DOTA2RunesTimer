@@ -1,3 +1,5 @@
+[EN](README.md) | [RU](README-RU.md)
+
 # DOTA2RunesTimer
 This is a Dota 2 timer that helps you better track rune spawns on the map. It displays currently available runes and the time remaining until they spawn next.
 
